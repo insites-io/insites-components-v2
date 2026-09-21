@@ -166,7 +166,7 @@ export class InsTab {
     this.insTabChange.emit({
       event: this.insTabItems[index],
       index: index,
-      label: this.insTabHeaders[index].innerText.trim()
+      label: this.insTabHeaders[index]?.innerText?.trim() ?? ''
     });
     this.setActiveTab(index);
     this.setActiveTabItem(index);
